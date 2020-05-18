@@ -10,9 +10,9 @@
 | [[Tools]]       |
 
 ## LINEAGE II HIGH FIVE
-[![Télécharger maintenant](https://git.melua.fr/melua/nephilimpack/raw/branch/master/images/highfive.png)](https://github.com/melua/nephilimpack/raw/master/CT2.6/extra/CT2.6_NephilimPack_Live.exe)
+[![Télécharger maintenant](https://github.com/melua/nephilimpack/raw/master/images/highfive.png)](https://github.com/melua/nephilimpack/raw/master/CT2.6/extra/CT2.6_NephilimPack_Live.exe)
 
-![Installeur](https://git.melua.fr/melua/nephilimpack/raw/branch/master/images/installeur.jpg)
+![Installeur](https://github.com/melua/nephilimpack/raw/master/images/installeur.jpg)
 
 ### Les options au choix
 - Désactivation de la censure
