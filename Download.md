@@ -42,4 +42,4 @@ Le développement du Nephilim Pack est interrompu depuis la fin de **Goddess of 
 
 
 ## Anciennes versions
-Si vous utilisez des versions antérieures de L2 Gracia, vous trouverez les installeurs [ici](http://nephilim.arviterre.com/old). Attention nous n'assurons plus aucun support sur ces versions obsolètes.
+Si vous utilisez des versions antérieures de L2 Gracia, vous trouverez les installeurs [ici](https://forge.melua.fr/melua/nephilimpack/src/branch/master/old). Attention nous n'assurons plus aucun support sur ces versions obsolètes.
