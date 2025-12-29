@@ -14,11 +14,11 @@ pour la vie de tous les jours et plus encore je vous conseille d'utiliser cet ex
 
 ## Afficher les blancs et les tabulations
 
-![](https://github.com/melua/nephilimpack/raw/master/images/npp_1.jpg)
+![](https://forge.melua.fr/melua/nephilimpack/raw/master/images/npp_1.jpg)
 
 ## Fenêtre Remplacer (à utiliser avec parcimonie)
 
-![](https://github.com/melua/nephilimpack/raw/master/images/npp_2.jpg)
+![](https://forge.melua.fr/melua/nephilimpack/raw/master/images/npp_2.jpg)
 
 Respecter la casse : fait la différence entre majusucles et minuscules (Reussi - reussi) \\
 Wrap around : autorise le changement d'expressions à l'intérieur de mots (réussite)
@@ -26,21 +26,21 @@ Wrap around : autorise le changement d'expressions à l'intérieur de mots (réu
 ## Tableur
 Le tableur est indispensable pour les modifications lourdes et pour copier/coller lors des changements de version de L2. Attention le tableur Microsoft Excel ne permet pas d'enregistrer au format d'encodage UTF-8, vous devez utiliser un tableur comme [[http://fr.openoffice.org/|OpenOffice Calc]] (en cas de problèmes avec la 3.2.0 utilisez une [[http://archive.services.openoffice.org/pub/openoffice-archive/localized/fr|version antérieure]]). Faites une installation personnalisée et n'installez que Calc !
 
-![](https://github.com/melua/nephilimpack/raw/master/images/scalc_1.jpg)
+![](https://forge.melua.fr/melua/nephilimpack/raw/master/images/scalc_1.jpg)
 
 Pour ouvrir les fichiers faites clique-droit //ouvrir avec...// et choisissez //OpenOffice.org 3.0//,
 cette fenêtre apparait alors :\\
 
-![](https://github.com/melua/nephilimpack/raw/master/images/scalc_2.jpg)
+![](https://forge.melua.fr/melua/nephilimpack/raw/master/images/scalc_2.jpg)
 
 Choisissez //Texte CSV//
 
-![](https://github.com/melua/nephilimpack/raw/master/images/scalc_3.jpg)
+![](https://forge.melua.fr/melua/nephilimpack/raw/master/images/scalc_3.jpg)
 
 Sélectionnez correctement: Unicode UTF-8, Séparé par : Tabulation, pas de séparateur de texte
 Lors de l'enregistrement de votre fichier, cette fenêtre apparait :\\
 
-![](https://github.com/melua/nephilimpack/raw/master/images/scalc_4.jpg)
+![](https://forge.melua.fr/melua/nephilimpack/raw/master/images/scalc_4.jpg)
 
 
 Sélectionnez OUI, vous pouvez aussi choisir de ne plus afficher cet avertissement
@@ -50,10 +50,10 @@ Sélectionnez OUI, vous pouvez aussi choisir de ne plus afficher cet avertisseme
   * Je vous conseille l'utilisation de **Notepad++** pour Chercher/Remplacer tout !
 
 ## Encodeur L2
-Il faut utiliser [[L2Dat_EncDec|https://github.com/melua/nephilimpack/raw/master/tools/includes/L2Dat_EncDec.zip?raw=true]]
+Il faut utiliser [[L2Dat_EncDec|https://forge.melua.fr/melua/nephilimpack/raw/master/tools/includes/L2Dat_EncDec.zip?raw=true]]
 
-![](https://github.com/melua/nephilimpack/raw/master/images/l2datencdec_1.jpg)
+![](https://forge.melua.fr/melua/nephilimpack/raw/master/images/l2datencdec_1.jpg)
 
 Dans Option vérifiez bien ceci:
 
-![](https://github.com/melua/nephilimpack/raw/master/images/l2datencdec_2.jpg)
+![](https://forge.melua.fr/melua/nephilimpack/raw/master/images/l2datencdec_2.jpg)
