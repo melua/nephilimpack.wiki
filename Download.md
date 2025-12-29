@@ -37,7 +37,7 @@ Après installation du Nephilim Pack il suffit d'ouvrir le fichier **version.ini
 Choisissez *french* ou *english* puis exécutez à nouveau le Nephilim Pack, vous verrez apparaître dans le récapitulatif d'installation *choix de la langue*. Une fois cette étape effectuée **on peut switcher entre anglais et francais** simplement en changeant le paramètre *language* et en utilisant le loaderNP, les mises à jour fonctionnent.
 
 ## Nouvelles versions
-Le développement du Nephilim Pack est interrompu depuis la fin de **Goddess of Destruction** : un installeur existe mais les options sont très incomplètes, vous pouvez le télécharger ici: [GD2.5 NephilimPack Live](https://git.melua.fr/melua/nephilimpack/raw/branch/master/GD2.5/extra/GD2.5_NephilimPack_Live.exe). Nous n'assurons aucun support sur cette bêta.
+Le développement du Nephilim Pack est interrompu depuis la fin de **Goddess of Destruction** : un installeur existe mais les options sont très incomplètes, vous pouvez le télécharger ici: [GD2.5 NephilimPack Live](https://forge.melua.fr/melua/nephilimpack/raw/branch/master/GD2.5/extra/GD2.5_NephilimPack_Live.exe). Nous n'assurons aucun support sur cette bêta.
 
 
 
